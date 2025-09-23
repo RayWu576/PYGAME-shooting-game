@@ -1,7 +1,7 @@
 # PYGAME-shooting-game
-射擊遊戲
+#射擊遊戲
 https://youtu.be/ZA9lxMfDqbA
-太空生存戰 (Space Survival)
+#太空生存戰 (Space Survival)
 
 簡介
 本專案以 Python 搭配 Pygame 套件實作一款即時反應型射擊遊戲，玩家需操控太空船在隕石雨中生存，並透過射擊擊毀隕石以獲取分數，同時收集隨機掉落的增益道具以延長生存時間。
