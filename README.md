@@ -1,5 +1,5 @@
 # PYGAME-shooting-game
-https://youtu.be/ZA9lxMfDqbA
+Demo影片:https://youtu.be/ZA9lxMfDqbA
 ## 太空生存戰 (Space Survival)
 
 ## 簡介
