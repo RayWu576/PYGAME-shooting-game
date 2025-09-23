@@ -1,12 +1,11 @@
 # PYGAME-shooting-game
-#射擊遊戲
 https://youtu.be/ZA9lxMfDqbA
-#太空生存戰 (Space Survival)
+##太空生存戰 (Space Survival)
 
-簡介
+##簡介
 本專案以 Python 搭配 Pygame 套件實作一款即時反應型射擊遊戲，玩家需操控太空船在隕石雨中生存，並透過射擊擊毀隕石以獲取分數，同時收集隨機掉落的增益道具以延長生存時間。
 
-遊戲特色
+##遊戲特色
 
 基本操作：玩家可透過左右方向鍵控制飛船位置，並使用空白鍵發射子彈。
 
@@ -20,7 +19,7 @@ https://youtu.be/ZA9lxMfDqbA
 
 重新開始機制：玩家失去所有生命後，遊戲自動回到開場畫面等待重新開始。
 
-技術細節
+##技術細節
 
 使用 物件導向設計 (OOP)：將遊戲元素如 Player、Rock、Bullet、Explosion、Power 皆封裝為獨立類別，方便管理與擴充。
 
@@ -30,7 +29,7 @@ https://youtu.be/ZA9lxMfDqbA
 
 遊戲狀態控制：具備開場畫面、遊戲進行與結束重啟的完整流程。
 
-學習收穫
+##學習收穫
 
 熟悉 Pygame 基本架構與遊戲迴圈設計。
 
